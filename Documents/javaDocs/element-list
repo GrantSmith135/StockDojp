@@ -1,0 +1,12 @@
+com.softdev.stocksim
+com.softdev.stocksim.API
+com.softdev.stocksim.auth
+com.softdev.stocksim.ui.classroom
+com.softdev.stocksim.ui.classroom.announcements
+com.softdev.stocksim.ui.classroom.chat
+com.softdev.stocksim.ui.classroom.classrooms.details
+com.softdev.stocksim.ui.classroom.classrooms.list
+com.softdev.stocksim.ui.classroom.management
+com.softdev.stocksim.ui.home
+com.softdev.stocksim.ui.search
+com.softdev.stocksim.ui.settings
